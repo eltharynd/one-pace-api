@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-09T01:01:03.199Z",
+  "lastUpdate": "2026-12-11T07:31:03.763Z",
   "title": "One Pace",
   "description": "As a child, Monkey D. Luffy dreamed of becoming King of the Pirates. But his life changed when he accidentally gained the power to stretch like rubber... at the cost of never being able to swim again! Years later, Luffy sets off in search of the \"One Piece\", said to be the greatest treasure in the world...\n\n~\n\nOne Pace is a fan project that recuts the *One Piece* anime in an endeavor to bring it more in line with the pacing of the original manga by Eiichiro Oda. The team accomplishes this by removing filler scenes not present in the source material, fixing animation errors and correcting subtitles.",
   "genre": [
@@ -933,9 +933,9 @@
       "fillerEpisodes": "51",
       "paceEpisodesCount": 3,
       "animeMinutes": 126,
-      "paceMinutes": 62,
-      "savedMinutes": 63,
-      "savedPercentage": 0.5025132275132275,
+      "paceMinutes": 59,
+      "savedMinutes": 66,
+      "savedPercentage": 0.5302910052910053,
       "resolution": "1080p",
       "episodes": [
         {
@@ -1313,9 +1313,9 @@
       "fillerEpisodes": "",
       "paceEpisodesCount": 8,
       "animeMinutes": 294,
-      "paceMinutes": 230,
-      "savedMinutes": 63,
-      "savedPercentage": 0.21547619047619032,
+      "paceMinutes": 221,
+      "savedMinutes": 72,
+      "savedPercentage": 0.24722222222222204,
       "resolution": "1080p",
       "episodes": [
         {
@@ -1485,9 +1485,9 @@
       "fillerEpisodes": "99, 102",
       "paceEpisodesCount": 21,
       "animeMinutes": 840,
-      "paceMinutes": 556,
-      "savedMinutes": 283,
-      "savedPercentage": 0.3371230158730159,
+      "paceMinutes": 554,
+      "savedMinutes": 285,
+      "savedPercentage": 0.3399007936507937,
       "resolution": "1080p",
       "episodes": [
         {
