@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-12T22:16:02.608Z",
+  "lastUpdate": "2026-12-21T16:01:03.705Z",
   "title": "One Pace",
   "description": "As a child, Monkey D. Luffy dreamed of becoming King of the Pirates. But his life changed when he accidentally gained the power to stretch like rubber... at the cost of never being able to swim again! Years later, Luffy sets off in search of the \"One Piece\", said to be the greatest treasure in the world...\n\n~\n\nOne Pace is a fan project that recuts the *One Piece* anime in an endeavor to bring it more in line with the pacing of the original manga by Eiichiro Oda. The team accomplishes this by removing filler scenes not present in the source material, fixing animation errors and correcting subtitles.",
   "genre": [
@@ -9951,13 +9951,13 @@
       "mangaChapters": "1058 - 1125",
       "mangaChaptersCount": 68,
       "animeEpisodes": "1086 - 1155",
-      "animeEpisodesCount": 45,
+      "animeEpisodesCount": 47,
       "fillerEpisodes": "",
-      "paceEpisodesCount": 22,
-      "animeMinutes": 945,
-      "paceMinutes": 594,
-      "savedMinutes": 350,
-      "savedPercentage": 0.3709171075837742,
+      "paceEpisodesCount": 23,
+      "animeMinutes": 987,
+      "paceMinutes": 626,
+      "savedMinutes": 360,
+      "savedPercentage": 0.36568726781492733,
       "resolution": "1080p",
       "episodes": [
         {
@@ -10421,42 +10421,27 @@
         {
           "arc": 36,
           "episode": 23,
-          "title": "[SHAVED] Kuma Cut 04",
-          "description": "Shaved Egghead Placeholder",
-          "released": "2026-04-07T00:00:00.000Z",
-          "mangaChapters": "1097-1097",
+          "title": "Ginny",
+          "description": "Kuma lived with Ginny in his old village until the injustices of the world pushed them to join Iva and Dragon as revolutionaries. However, when tragedy befell Ginny, Kuma found a new purpose in life in the newborn she left behind.",
+          "mangaChapters": "1097-1098",
+          "animeEpisodes": "1131-1132",
+          "released": "2026-12-20T00:00:00.000Z",
           "files": {
             "standard": {
-              "CRC32": "5E22DB54",
-              "hash": "ac1940dabd4657ea19046762349a5b361d439533",
-              "magnetURI": "magnet:?xt=urn:btih:ac1940dabd4657ea19046762349a5b361d439533&dn=%5BShaved%20Egghead%20%2B%20Kuma%20Cut%5D%20One%20Piece%20-%20S22E42-E70%20(Egghead)%20%5B1080p%20WEB%20x264%5D%20%7BTags%3AL1%3BV7%3BC2%3BA%3Dja%2Cen%3BF%3Den%2Ceses%3B%7D&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fwepzone.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fuabits.today%3A6990%2Fannounce&tr=udp%3A%2F%2Ftracker.wildkat.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.t-1.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentorrent.top%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.flatuslifir.is%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bluefrog.pw%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.auctor.tv%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.anirena.com%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.anirena.com%3A80%2Fannounce",
-              "duration": 1190,
-              "variant": "standard",
-              "partOfBundle": true
+              "CRC32": "A2AF36C9",
+              "duration": 2075,
+              "variant": "standard"
+            },
+            "extended": {
+              "CRC32": "8CDE785C",
+              "duration": 2186,
+              "variant": "extended"
             }
           }
         },
         {
           "arc": 36,
           "episode": 24,
-          "title": "[SHAVED] Kuma Cut 05",
-          "description": "Shaved Egghead Placeholder",
-          "released": "2026-04-07T00:00:00.000Z",
-          "mangaChapters": "1098-1098",
-          "files": {
-            "standard": {
-              "CRC32": "01E146AF",
-              "hash": "ac1940dabd4657ea19046762349a5b361d439533",
-              "magnetURI": "magnet:?xt=urn:btih:ac1940dabd4657ea19046762349a5b361d439533&dn=%5BShaved%20Egghead%20%2B%20Kuma%20Cut%5D%20One%20Piece%20-%20S22E42-E70%20(Egghead)%20%5B1080p%20WEB%20x264%5D%20%7BTags%3AL1%3BV7%3BC2%3BA%3Dja%2Cen%3BF%3Den%2Ceses%3B%7D&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fwepzone.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fuabits.today%3A6990%2Fannounce&tr=udp%3A%2F%2Ftracker.wildkat.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.t-1.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentorrent.top%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.flatuslifir.is%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bluefrog.pw%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.auctor.tv%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.anirena.com%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.anirena.com%3A80%2Fannounce",
-              "duration": 1185,
-              "variant": "standard",
-              "partOfBundle": true
-            }
-          }
-        },
-        {
-          "arc": 36,
-          "episode": 25,
           "title": "[SHAVED] Kuma Cut 06",
           "description": "Shaved Egghead Placeholder",
           "released": "2026-04-07T00:00:00.000Z",
@@ -10474,7 +10459,7 @@
         },
         {
           "arc": 36,
-          "episode": 26,
+          "episode": 25,
           "title": "[SHAVED] Kuma Cut 07",
           "description": "Shaved Egghead Placeholder",
           "released": "2026-04-07T00:00:00.000Z",
@@ -10492,7 +10477,7 @@
         },
         {
           "arc": 36,
-          "episode": 27,
+          "episode": 26,
           "title": "[SHAVED] Kuma Cut 08",
           "description": "Shaved Egghead Placeholder",
           "released": "2026-04-07T00:00:00.000Z",
@@ -10510,7 +10495,7 @@
         },
         {
           "arc": 36,
-          "episode": 28,
+          "episode": 27,
           "title": "[SHAVED] Kuma Cut 09",
           "description": "Shaved Egghead Placeholder",
           "released": "2026-04-07T00:00:00.000Z",
@@ -10528,7 +10513,7 @@
         },
         {
           "arc": 36,
-          "episode": 29,
+          "episode": 28,
           "title": "[SHAVED] Kuma Cut 10",
           "description": "Shaved Egghead Placeholder",
           "released": "2026-06-17T00:00:00.000Z",
@@ -10546,7 +10531,7 @@
         },
         {
           "arc": 36,
-          "episode": 30,
+          "episode": 29,
           "title": "[SHAVED] Shaved Egghead 11",
           "description": "Shaved Egghead Placeholder",
           "released": "2025-12-29T00:00:00.000Z",
@@ -10564,7 +10549,7 @@
         },
         {
           "arc": 36,
-          "episode": 31,
+          "episode": 30,
           "title": "[SHAVED] Shaved Egghead 12",
           "description": "Shaved Egghead Placeholder",
           "released": "2025-09-15T00:00:00.000Z",
@@ -10582,7 +10567,7 @@
         },
         {
           "arc": 36,
-          "episode": 32,
+          "episode": 31,
           "title": "[SHAVED] Shaved Egghead 13",
           "description": "Shaved Egghead Placeholder",
           "released": "2025-10-17T00:00:00.000Z",
@@ -10600,7 +10585,7 @@
         },
         {
           "arc": 36,
-          "episode": 33,
+          "episode": 32,
           "title": "[SHAVED] Shaved Egghead 14",
           "description": "Shaved Egghead Placeholder",
           "released": "2025-10-26T00:00:00.000Z",
@@ -10618,7 +10603,7 @@
         },
         {
           "arc": 36,
-          "episode": 34,
+          "episode": 33,
           "title": "[SHAVED] Shaved Egghead 15",
           "description": "Shaved Egghead Placeholder",
           "released": "2025-12-13T00:00:00.000Z",
@@ -10636,7 +10621,7 @@
         },
         {
           "arc": 36,
-          "episode": 35,
+          "episode": 34,
           "title": "[SHAVED] Shaved Egghead 16",
           "description": "Shaved Egghead Placeholder",
           "released": "2025-12-16T00:00:00.000Z",
@@ -10654,7 +10639,7 @@
         },
         {
           "arc": 36,
-          "episode": 36,
+          "episode": 35,
           "title": "[SHAVED] Shaved Egghead 17",
           "description": "Shaved Egghead Placeholder",
           "released": "2025-12-27T00:00:00.000Z",
@@ -10672,7 +10657,7 @@
         },
         {
           "arc": 36,
-          "episode": 37,
+          "episode": 36,
           "title": "[SHAVED] Shaved Egghead 18",
           "description": "Shaved Egghead Placeholder",
           "released": "2026-01-10T00:00:00.000Z",
@@ -10690,7 +10675,7 @@
         },
         {
           "arc": 36,
-          "episode": 38,
+          "episode": 37,
           "title": "[SHAVED] Shaved Egghead 19",
           "description": "Shaved Egghead Placeholder",
           "released": "2026-02-03T00:00:00.000Z",
@@ -10708,7 +10693,7 @@
         },
         {
           "arc": 36,
-          "episode": 39,
+          "episode": 38,
           "title": "[SHAVED] Shaved Egghead 20",
           "description": "Shaved Egghead Placeholder",
           "released": "2026-02-11T00:00:00.000Z",
@@ -10726,7 +10711,7 @@
         },
         {
           "arc": 36,
-          "episode": 40,
+          "episode": 39,
           "title": "[SHAVED] Shaved Egghead 21",
           "description": "Shaved Egghead Placeholder",
           "released": "2026-02-17T00:00:00.000Z",
@@ -10744,7 +10729,7 @@
         },
         {
           "arc": 36,
-          "episode": 41,
+          "episode": 40,
           "title": "[SHAVED] Shaved Egghead 22",
           "description": "Shaved Egghead Placeholder",
           "released": "2026-02-19T00:00:00.000Z",
