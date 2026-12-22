@@ -10429,11 +10429,15 @@
           "files": {
             "standard": {
               "CRC32": "A2AF36C9",
+              "hash": "a2e2347b3722faa442ddf4bfe673ae253b338966",
+              "magnetURI": "magnet:?xt=urn:btih:a2e2347b3722faa442ddf4bfe673ae253b338966&dn=%5BOne%20Pace%5D%5B1097-1098%5D%20Egghead%2023%20%5B1080p%5D%5BA2AF36C9%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
               "duration": 2075,
               "variant": "standard"
             },
             "extended": {
               "CRC32": "8CDE785C",
+              "hash": "056c54dc8f6b9fce3a693872c34ef31ca8365d87",
+              "magnetURI": "magnet:?xt=urn:btih:056c54dc8f6b9fce3a693872c34ef31ca8365d87&dn=%5BOne%20Pace%5D%5B1097-1098%5D%20Egghead%2023%20-%20Extended%20Cut%20%5B1080p%5D%5B8CDE785C%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
               "duration": 2186,
               "variant": "extended"
             }
