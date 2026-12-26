@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-24T11:16:02.651Z",
+  "lastUpdate": "2026-12-26T03:46:02.722Z",
   "title": "One Pace",
   "description": "As a child, Monkey D. Luffy dreamed of becoming King of the Pirates. But his life changed when he accidentally gained the power to stretch like rubber... at the cost of never being able to swim again! Years later, Luffy sets off in search of the \"One Piece\", said to be the greatest treasure in the world...\n\n~\n\nOne Pace is a fan project that recuts the *One Piece* anime in an endeavor to bring it more in line with the pacing of the original manga by Eiichiro Oda. The team accomplishes this by removing filler scenes not present in the source material, fixing animation errors and correcting subtitles.",
   "genre": [
@@ -5379,9 +5379,9 @@
       "fillerEpisodes": "542",
       "paceEpisodesCount": 24,
       "animeMinutes": 1096,
-      "paceMinutes": 720,
-      "savedMinutes": 375,
-      "savedPercentage": 0.3428332573339414,
+      "paceMinutes": 724,
+      "savedMinutes": 372,
+      "savedPercentage": 0.3393676850585196,
       "resolution": "720p,1080p",
       "episodes": [
         {
@@ -5448,15 +5448,12 @@
           "description": "The mermaids of Fishman Island give the Straw Hats a warm welcome, but Sanji is struck with a sudden medical emergency! Luffy and co. take their anemic friend to the Mermaid Cafe to rest, where they are introduced to its soothsaying owner.",
           "mangaChapters": "609-610",
           "animeEpisodes": "528-529",
-          "released": "2013-04-02T00:00:00.000Z",
+          "released": "2026-12-25T00:00:00.000Z",
           "files": {
             "standard": {
-              "CRC32": "9E0A91E9",
-              "hash": "fd204b5dc346f5458f7f04cf1ad98679aaf9586e",
-              "magnetURI": "magnet:?xt=urn:btih:fd204b5dc346f5458f7f04cf1ad98679aaf9586e&dn=%5BOne+Pace%5D%5B603-653%5D+Fishman+Island+%5B720p%5D&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=udp%3A%2F%2Fexplodie.org%3A6969",
-              "duration": 1724,
-              "variant": "standard",
-              "partOfBundle": true
+              "CRC32": "2730F74C",
+              "duration": 1952,
+              "variant": "standard"
             }
           }
         },
